@@ -1,0 +1,55 @@
+import type { Music } from '../types/music'
+
+export const initialMusics: Music[] = [
+  {
+    id: '1',
+    titulo: 'Bohemian Rhapsody',
+    cantorBanda: 'Queen',
+    tom: 'Bb',
+    genero: 'Rock',
+    palavrasChave: ['clássico', 'épico', 'ópera'],
+    dataCriacao: new Date('2024-01-15'),
+    dataAtualizacao: new Date('2024-01-15'),
+  },
+  {
+    id: '2',
+    titulo: 'Hotel California',
+    cantorBanda: 'Eagles',
+    tom: 'Bm',
+    genero: 'Rock',
+    palavrasChave: ['clássico', 'guitarra', 'califórnia'],
+    dataCriacao: new Date('2024-01-20'),
+    dataAtualizacao: new Date('2024-01-20'),
+  },
+  {
+    id: '3',
+    titulo: 'Imagine',
+    cantorBanda: 'John Lennon',
+    tom: 'C',
+    genero: 'Pop',
+    palavrasChave: ['paz', 'inspirador', 'piano'],
+    dataCriacao: new Date('2024-02-01'),
+    dataAtualizacao: new Date('2024-02-01'),
+  },
+  {
+    id: '4',
+    titulo: 'Stairway to Heaven',
+    cantorBanda: 'Led Zeppelin',
+    tom: 'Am',
+    genero: 'Rock',
+    palavrasChave: ['épico', 'guitarra', 'progressivo'],
+    dataCriacao: new Date('2024-02-10'),
+    dataAtualizacao: new Date('2024-02-10'),
+  },
+  {
+    id: '5',
+    titulo: 'Blinding Lights',
+    cantorBanda: 'The Weeknd',
+    tom: 'Dm',
+    genero: 'Pop',
+    palavrasChave: ['eletrônico', 'dançante', 'moderno'],
+    dataCriacao: new Date('2024-02-15'),
+    dataAtualizacao: new Date('2024-02-15'),
+  },
+]
+
